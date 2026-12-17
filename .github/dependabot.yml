@@ -1,10 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
+  # No pip ecosystem: the app uses the standard library only and has no manifest.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:

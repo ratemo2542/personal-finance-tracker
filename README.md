@@ -25,7 +25,8 @@ The database is created automatically at `finance.db` in the current directory. 
 
 ## Project structure
 - `main.py` — CLI and database operations
-- `tests/test_finance.py` — automated tests
+- `tests/test_finance.py` — persistence and amount validation
+- `tests/test_finance_tracker.py` — income, expenses, and rejected transactions
 
 ## Safety
 This is a personal record-keeping tool, not financial advice or a banking application.
